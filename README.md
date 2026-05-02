@@ -116,9 +116,11 @@ Full execution plan tracked privately. Public visibility limited to architecture
 
 ## About
 
-Built and maintained by [Altweb](https://github.com/Altweb-dev) — independent AI engineering studio focused on production-grade WhatsApp agents for Brazilian SMBs.
+NITA is deployed in production for a Brazilian wellness brand,
+implementing a proprietary clinical nutrition methodology.
 
-Lead engineer: Ricardo Pereira · `ricardo@altweb.ai`
+Built and operated by [Altweb.ai](https://altweb.ai), a Brazilian
+AI agency focused on production AI agents for vertical SaaS.
 
 ## License
 
